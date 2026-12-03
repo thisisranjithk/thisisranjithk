@@ -7,7 +7,7 @@ Software engineer | Specialized in React | Aspiring Full stack Web developer | M
 As a Software Engineer specializing in React, I have a strong passion for building dynamic, user-friendly web applications. I focus on creating responsive and high-performance user interfaces using React, seamlessly integrating them with robust backend systems powered by Node.js and Express. While my primary expertise lies in React, I am well-versed in the full MERN stack, enabling me to collaborate effectively across both front-end and back-end development. I take pride in writing clean, efficient code and continuously enhancing my skills to stay updated with the latest industry trends.
 
 * 🌍  I'm based in Vellore, Tamilnadu
-* 🖥️  See my portfolio at [MyPortfolio](http://ranjithk.vercel.app/)
+* 🖥️  See my portfolio at [MyPortfolio](http://ranjithk-dev.vercel.app/)
 * ✉️  You can contact me at [thisisranjithk@gmail.com](mailto:thisisranjithk@gmail.com)
 * 🧠  I'm learning Nodejs, DSA
 
